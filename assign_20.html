@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object Iteration</title>
+</head>
+<body>
+    <h2>Object Property Iteration (for...in)</h2>
+    <button onclick="iterateObject()">Show Object Properties</button>
+    <p id="objectResult"></p>
+
+    <script>
+        function iterateObject() {
+            let person = { name: "Arjun mahato", age: 19,state: "Jharkhand",city: "dhanbad" };
+            let output = "";
+            for (let key in person) {
+                output += key + ": " + person[key] + "<br>";
+            }
+            document.getElementById("objectResult").innerHTML = output;
+        }
+    </script>
+</body>
+</html>

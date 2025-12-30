@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket Price Calculator</title>
+</head>
+<body>
+    <h2>Ticket Price Calculator</h2>
+    
+    <label for="age">Enter your age:</label>
+    <input type="number" id="age" min="0">
+    
+    <button onclick="calculatePrice()">Calculate Price</button>
+    
+    <p id="result"></p>
+    
+    <script>
+        function calculatePrice() {
+            let age = parseInt(document.getElementById("age").value);
+            let price;
+            
+            if (age < 12) {
+                price = 5;
+            } else if (age < 18) {
+                price = 10;
+            } else if (age < 60) {
+                price = 20;
+            } else {
+                price = 15;
+            }
+            
+            document.getElementById("result").innerText = "Ticket Price: " + price;
+        }
+    </script>
+</body>
+</html>

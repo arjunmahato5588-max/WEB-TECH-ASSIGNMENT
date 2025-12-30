@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Iteration</title>
+</head>
+<body>
+    <h2>Array Iteration (for...of)</h2>
+    <button onclick="iterateArray()">Show Array Elements</button>
+    <p id="arrayResult"></p>
+
+    <script>
+        function iterateArray() {
+            let fruits = ["Apple", "Banana", "Cherry", "Mango"];
+            let output = "";
+            for (let fruit of fruits) {
+                output += fruit + "<br>";
+            }
+            document.getElementById("arrayResult").innerHTML = output;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sort Three Numbers</title>
+</head>
+<body>
+    <script>
+        let a = 0, b = -1, c = 4;  
+        let sorted;
+
+        if (a > b) {
+            if (a > c) {
+                if (b > c) sorted = [a, b, c];
+                else sorted = [a, c, b];
+            } else {
+                sorted = [c, a, b];
+            }
+        } else {
+            if (b > c) {
+                if (a > c) sorted = [b, a, c];
+                else sorted = [b, c, a];
+            } else {
+                sorted = [c, b, a];
+            }
+        }
+
+        alert("Sorted order: " + sorted.join(", "));
+    </script>
+</body>
+</html>
